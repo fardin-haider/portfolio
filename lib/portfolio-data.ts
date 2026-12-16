@@ -3,10 +3,10 @@ export type Status = 'Live' | 'In progress' | 'Demo' | 'Academic' | 'Prototype'
 export const profile = {
   name: 'Fardin Haider',
   location: 'Dhaka, Bangladesh',
-  role: 'CSE student at North South University',
-  headline: 'Building practical software and automations.',
+  role: 'CSE student · Full-stack & automation',
+  headline: 'I build full-stack tools and workflow automations.',
   intro:
-    'I build useful web tools and connect everyday apps with workflow automation, focusing on clear solutions to real, repetitive problems.',
+    'I build practical software for real workflows, from a live invoicing app for my digital-goods store to n8n automations for small teams.',
   email: 'rdautomation.hdr@gmail.com',
   links: {
     email: 'mailto:rdautomation.hdr@gmail.com',
@@ -19,9 +19,8 @@ export const profile = {
 }
 
 export const about = [
-  "I'm a first-year Computer Science & Engineering student at North South University in Dhaka, and the founder of RD Group, a small venture I run alongside my studies. Most of my building happens through RD Automation, where I design n8n workflows for small businesses: lead intake, outreach, content pipelines and customer messaging.",
-  'When my own digital-goods store outgrew spreadsheets, I built RD Invoice, a full-stack invoicing app that is now live and used daily. I build with AI-assisted tools like Codex and Claude, and I try to be clear about what I designed, tested and learned along the way.',
-  'I prefer scoped work with a visible deliverable, and I would rather be honest about what a system can and cannot do than oversell it.',
+  "I'm a Computer Science & Engineering student at North South University in Dhaka, building software alongside running RD Group. My work spans RD Invoice, a full-stack invoicing app used by our store, and workflow automations for small businesses.",
+  'I use AI-assisted tools as part of my workflow. For RD Invoice, I owned the scope, architecture decisions, review and testing, and I aim to describe clearly what is live, in progress or still a prototype.',
 ]
 
 export const flagship = {

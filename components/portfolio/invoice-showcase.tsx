@@ -6,7 +6,7 @@ export function InvoiceShowcase() {
   const host = flagship.url.replace(/^https?:\/\//, '')
 
   return (
-    <figure className="flex flex-col gap-4 animate-in fade-in slide-in-from-bottom-6 duration-1000">
+    <figure className="flex min-w-0 flex-col gap-4 animate-in fade-in slide-in-from-bottom-6 duration-1000">
       <a
         href={flagship.url}
         target="_blank"
