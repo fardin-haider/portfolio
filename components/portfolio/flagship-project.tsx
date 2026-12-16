@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { ArrowUpRight, Check } from 'lucide-react'
 import { flagship } from '@/lib/portfolio-data'
 import { Section, SectionHeading, StatusBadge, Tag } from './primitives'
@@ -26,15 +27,24 @@ export function FlagshipProject() {
               </li>
             ))}
           </ul>
-          <a
-            href={flagship.url}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex w-fit items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
-          >
-            Try the live demo
-            <ArrowUpRight className="size-4" aria-hidden="true" />
-          </a>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href={flagship.url}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex w-fit items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+            >
+              Try the live demo
+              <ArrowUpRight className="size-4" aria-hidden="true" />
+            </a>
+            <Link
+              href="/work/rd-invoice"
+              className="inline-flex w-fit items-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-medium transition-colors hover:bg-secondary"
+            >
+              Read the case study
+              <ArrowUpRight className="size-4" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
         <div className="flex flex-col justify-between gap-8 border-t border-border bg-background/50 p-6 md:p-10 lg:border-l lg:border-t-0">
           <div className="flex flex-col gap-3">
